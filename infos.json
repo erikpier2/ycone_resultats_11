@@ -25,67 +25,112 @@
     "maj": "18/10/2026 16:37"
   },
 
-  "groupe2": {
-    "titre": "",
-    "textes": [
-      ""
-    ],
-    "liens": [
-      {
-        "texte": "",
-        "url": ""
-      },
-      {
-        "texte": "",
-        "url": ""
-      }
-    ],
-    "maj": ""
-  },
+"groupe2": {
+  "titre": "Sprint régionale Saint-Fargeau(89) dim 29/11 le matin",
+  "textes": [
+    "limite d'inscription vendredi 20/11",
+    "Etape 15 de la Coupe de Ligue",
+    ""  
+  ],
+  "liens": [
+    {
+      "texte": "cdco89",
+      "url": "https://cdco89.fr/championnat-de-lyonne-2026/"
+    },
+    {
+      "texte": "Annonce",
+      "url": "https://drive.google.com/file/d/1Elr2GHP-gAbG0s1xIutMYYoEuzgtbIR_/view?usp=sharing"
+    },
+    {
+      "texte": "Résultats OrientLive",
+      "url": "https://perrin.alwaysdata.net/co-live/index.html?course_id=27"
+    },
+    {
+      "texte":"Résultats",
+      "url":"https://drive.google.com/file/d/1Z4H_mPPVuKO0eNk4lWpvbNoOSxMTYV7I/view?usp=drive_link"
+    },
+    {
+      "texte": "Temps intermédiaires SI",
+      "url": "https://drive.google.com/file/d/103_B7oIvxWQCSx0rhhs9A6LV9FItuGSY/view?usp=drive_link"
+    },
+    {
+      "texte": "",
+      "url": ""
+    },
+    {
+      "texte": "",
+      "url": ""
+    }
+  ],
+    "maj": "30/11/2026 19:37"
+},
 
   "groupe3": {
-    "titre": "",
+    "titre": "MD régionale Saint-Fargeau(89) dim 29/11",
     "textes": [
-      ""
-    ],
+    "limite d'inscription vendredi 20/11",
+    "Etape 16 de la Coupe de Ligue",
+    "Championnat de l'Yonne 2026"
+  ],
     "liens": [
-      {
-        "texte": "",
-        "url": ""
-      },
-      {
-        "texte": "",
-        "url": ""
-      }
-    ],
-    "maj": "18/10/2026 17:36"
-  },
+    {
+      "texte": "CDCO89 ",
+      "url": "https://cdco89.fr/championnat-de-lyonne-2026/"
+    },
+    {
+      "texte": "Annonce",
+      "url": "https://drive.google.com/file/d/1RgZe7EyrGk7A5q67RBb5HkmcBq2S-s2J/view?usp=sharing"
+    },
+    {
+      "texte": "Résultats OrientLive",
+      "url": "https://perrin.alwaysdata.net/co-live/index.html?course_id=28"
+    },          
+    {
+      "texte": "Résultats",
+      "url": "https://drive.google.com/file/d/1bN1fqnmdahWwkOZGiEHyVl97TmL-UEW7/view?usp=drive_link"
+    },
+    {
+      "texte":"Temps intermédiaires SI",
+      "url":"https://drive.google.com/file/d/1yAkPBZQq_0nLvim-ePxiHIfe1GEGtLYV/view?usp=drive_link"
+    },
+    {
+      "texte": "",
+      "url": ""
+    },            
+    {
+      "texte": "",
+      "url": ""
+    }
+  ],
+  "maj": "30/11/2026 19:37"
+},
 
-    "groupe4": {
-    "titre": "",
+  "groupe4": {
+    "titre": "CO-VTT Challenge Samoisien MD dép. Samois s/S.(77) 28/11",
     "textes": [
-      "",
+      "Au coeur de la forêt de Fontainebleau, l'AS Samois vous invite à vivre une aventure grandeur nature où le sens de l'orientation fait la différence.",
+      "Clôture des inscriptions le 20/11/2026",
       ""
     ],
     "liens": [
       {
-        "texte": "",
-        "url": ""
+        "texte": "Site Web",        
+        "url": "http://www.samois.coursedorientation.fr/"
       },
       {
-        "texte": "",        
-        "url": ""
+        "texte": "Annonce",
+        "url": "https://api.ffcorientation.fr/media/invitations/Aa_SAMOIS__SAMEDI__28_NOV__P1lC9Ne.pdf"
       },
       {
-        "texte": "",
-        "url": ""
+        "texte": "Résultats",
+        "url": "http://www.samois.coursedorientation.fr/resultats_28_nov_samois.pdf"
       },
       {
-        "texte": "",
-        "url": ""
+        "texte": "Temps intermédiaires SI",
+        "url": "http://www.samois.coursedorientation.fr/resultats-si-28-samois.pdf"
       }
     ],
-    "maj": "18/10/2026 17:51"
+    "maj": "30/11/2026 18:26"
   },
 
   "groupe5": {
